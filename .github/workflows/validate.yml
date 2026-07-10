@@ -1,0 +1,34 @@
+name: Validate skill
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Agent Skills validator
+        run: >-
+          python -m pip install --disable-pip-version-check
+          "git+https://github.com/agentskills/agentskills.git@38a2ff82958afee88dadf4831509e6f7e9d8ef4e#subdirectory=skills-ref"
+
+      - name: Validate Agent Skills format
+        run: skills-ref validate .
+
+      - name: Check generated prompt
+        run: python scripts/build-single-file.py --check
+
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v

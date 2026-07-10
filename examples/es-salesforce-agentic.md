@@ -2,7 +2,7 @@
 
 **Under review:** ["Interacción agéntica con el cliente: el nuevo marketing"](https://www.salesforce.com/es/blog/agentic-customer-engagement/), published vendor thought leadership.
 
-**Why this example is here:** two things at once. The verdict comes back in the language of the piece, with every quotation left exactly as it was written. And the antithesis flip fires in any language: Spanish spells it `no… sino…`, and this article uses it three times in six paragraphs.
+**Why this example is here:** two things at once. The verdict comes back in the language of the piece, with quotations kept in their original language except for any safety redaction. And the antithesis flip fires in any language: Spanish spells it `no… sino…`, and this article uses it three times in six paragraphs.
 
 ---
 
@@ -30,7 +30,7 @@ La plantilla llegó de la oficina central y nadie se molestó en traducir el ró
 
 **6.** «un agente de contenido genera un artículo de blog; este activa a un agente de redes sociales para promocionarlo, mientras un agente de rendimiento optimiza su distribución.»
 
-Léalo otra vez y dígame si no acaba de describir, con precisión admirable, el proceso que produjo el artículo que estoy leyendo.
+Léalo otra vez y dígame si no acaba de describir, con precisión admirable, el proceso que el artículo está vendiendo: un agente redacta, otro promociona y un tercero optimiza. La plantilla se ha puesto a describir a sí misma.
 
 **Procedencia:** el molde estándar del blog corporativo de software. Tres viñetas de conclusiones, el anuncio de una nueva era, cuatro capacidades con títulos en negrita, cinco pasos para prepararse, la demo al final y unas preguntas frecuentes que responden lo que nadie preguntó.
 

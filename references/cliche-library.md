@@ -37,6 +37,23 @@ results-driven, detail-oriented, self-starter, go-getter, team player, hard-work
 ### Hedge-and-filler transitions
 It is worth noting that, It goes without saying, Needless to say, As we all know, At its core, When you really think about it, More often than not, In many ways, To a certain extent, That said, With that being said, Ultimately (as a filler), Simply put (before something not simple), In conclusion (restating the opening).
 
+## Spanish
+
+### Hype and tech buzz
+líder del mercado, líder en su categoría, de vanguardia, de última generación, sin precedentes, incomparable, revolucionario, disruptivo, transformador, impulsado por IA, basado en IA, inteligente (como adjetivo comodín), automatizado, hiperpersonalizado, fluido, sin fricciones, escalable (cuando es vacío), robusto (cuando es vacío), de extremo a extremo (cuando es vacío), preparado para el futuro.
+
+### Business and consulting jargon
+sinergia, propuesta de valor (cuando es vacía), valor añadido, mejores prácticas (como relleno), hoja de ruta, caso de uso (como relleno), palanca, palancas de crecimiento, poner en valor, mover la aguja, círculo virtuoso, cambio de paradigma, factor diferencial, solución integral, solución 360, experiencia omnicanal, centrado en el cliente, orientado a resultados, información accionable, dar el siguiente paso.
+
+### Opening and announcement reflexes
+Nos complace anunciar, estamos encantados de compartir, presentamos, conoce X, di adiós a X, da la bienvenida a Y, imagina un mundo en el que, lo que nadie te cuenta, aquí está la clave, el resultado, pero hay un problema, sin más preámbulos, únete al movimiento, sé parte de algo más grande.
+
+### Time and trend cliches
+en el mundo acelerado de hoy, en un mundo cada vez más digital, en la era de la IA, más que nunca, el futuro ya está aquí, X es el nuevo Y, vivimos un cambio de paradigma, mientras navegamos estos tiempos inciertos, la nueva normalidad.
+
+### Hedge-and-filler transitions
+cabe destacar que, no hace falta decir que, como todos sabemos, en esencia, en muchos sentidos, en última instancia (como relleno), dicho esto, en conclusión (si solo repite el inicio), en definitiva, sin lugar a dudas.
+
 ## Chinese
 
 ### 营销黑话

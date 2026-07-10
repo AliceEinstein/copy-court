@@ -10,7 +10,7 @@ Generating that file instead of hand-maintaining it is the whole point: two
 copies of the same prose drift, and the drift always shows up in the copy
 nobody is looking at.
 
-Usage: python3 scripts/build-single-file.py
+Usage: python3 scripts/build-single-file.py [--check]
 """
 
 import re
@@ -64,11 +64,7 @@ def demote_headings(text: str) -> str:
     return re.sub(r"^(#{1,5}) ", r"#\1 ", text, flags=re.MULTILINE)
 
 
-def main() -> int:
-    for path in (SKILL, LIBRARY):
-        if not path.exists():
-            sys.exit(f"missing required file: {path}")
-
+def build_content() -> str:
     skill = strip_frontmatter(SKILL.read_text(encoding="utf-8"))
 
     if NEEDLE not in skill:
@@ -84,7 +80,27 @@ def main() -> int:
     library = re.sub(r"\A# The Marketing Cliche Library\n+", "", library, count=1)
     library = demote_headings(library)
 
-    OUT.write_text(HEADER + skill.rstrip() + APPENDIX + library.strip() + "\n", encoding="utf-8")
+    return HEADER + skill.rstrip() + APPENDIX + library.strip() + "\n"
+
+
+def main() -> int:
+    for path in (SKILL, LIBRARY):
+        if not path.exists():
+            sys.exit(f"missing required file: {path}")
+
+    content = build_content()
+    if "--check" in sys.argv[1:]:
+        if not OUT.exists():
+            sys.exit(f"generated file is missing: {OUT}")
+        if OUT.read_text(encoding="utf-8") != content:
+            sys.exit(
+                f"generated file is stale: {OUT}\n"
+                "Run scripts/build-single-file.py to regenerate it."
+            )
+        print(f"checked {OUT.relative_to(ROOT)} ({OUT.stat().st_size:,} bytes)")
+        return 0
+
+    OUT.write_text(content, encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size:,} bytes)")
     return 0
 
