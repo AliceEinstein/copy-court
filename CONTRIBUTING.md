@@ -11,7 +11,7 @@ Before opening a pull request, run:
 ```sh
 python3 scripts/build-single-file.py --check
 python3 -m unittest discover -s tests -v
-skills-ref validate .
+skills-ref validate "$PWD"
 ```
 
 The `validate` GitHub Actions job must pass before merging. The maintainer should protect `main` against force-push and deletion and require the `validate` status check on pull requests.
