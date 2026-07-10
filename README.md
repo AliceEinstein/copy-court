@@ -102,6 +102,14 @@ python3 scripts/build-single-file.py
 
 The venom is the point, but it is never empty. Every barb has to carry information, because vague insult is exactly the kind of writing she despises. When a piece is genuinely good, she says so plainly and points to the stroke that earned it. Her praise is rare, which is what makes it worth having.
 
+## About
+
+Copy Court is one of a series of marketing skills built by Alice Ren, founder of [Smartify Marketing](https://smartifymarketing.com), a B2B SaaS marketing partner.
+
+It came out of a working problem. A marketer drafts with a machine, publishes, and readers smell the template long before they can name what they smell. Better to do the smelling first, in private, while there is still time to fix it.
+
+The examples in this repository are verdicts on real, publicly published marketing copy, quoted briefly for criticism. One of them is a verdict on the author's own article. She did not exempt herself, and neither should you.
+
 ## License
 
 MIT. Use it, fork it, teach your own editor to be crueler.

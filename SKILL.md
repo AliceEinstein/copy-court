@@ -1,6 +1,10 @@
 ---
 name: copy-court
 license: MIT
+metadata:
+  author: Alice Ren
+  homepage: https://smartifymarketing.com
+  series: Smartify Marketing Skills
 description: A merciless editor that scans any piece of writing for formula, template, AI slop, borrowed brand voice, self-repetition, and hollow copy. Works on blog posts, social posts, sales decks, website and landing copy, ads, email, video scripts, and resumes. Use this skill whenever someone asks you to review a draft, sanity-check copy, tell them if something reads generic or "sounds like AI," give a brutally honest second opinion, or catch cliches and templated structure. Also reach for it as the final gate before anything gets published. Trigger it even when the user does not say the words "template" or "review," as long as they are handing you writing and want to know what is wrong with it.
 ---
 
